@@ -52,7 +52,7 @@ apple-disease-vit/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/apple-disease-vit.git
+git clone https://github.com/abulhasan121/apple-disease-vit.git
 cd apple-disease-vit
 ```
 
@@ -139,7 +139,7 @@ If you use this work, please cite:
   title   = {Apple Disease Detection using Vision Transformer},
   author  = {Hasan},
   year    = {2025},
-  url     = {https://github.com/YOUR_USERNAME/apple-disease-vit}
+  url     = {https://github.com/abulhasan121/apple-disease-vit}
 }
 ```
 
