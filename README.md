@@ -137,7 +137,7 @@ If you use this work, please cite:
 ```
 @misc{hasan2025appledisease,
   title   = {Apple Disease Detection using Vision Transformer},
-  author  = {Hasan},
+  author  = {Shah Md Abul Hasan},
   year    = {2025},
   url     = {https://github.com/abulhasan121/apple-disease-vit}
 }
